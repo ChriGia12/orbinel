@@ -118,7 +118,7 @@ p { margin: 0 0 1em; color: var(--tenue); }
 .intestazione p { margin: 0; }
 
 /* schede */
-.squadra { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.squadra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
 .membro { gap: 8px; }
 .membro .iniziali { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--arancio); color: var(--bg); font: 500 16px/1 var(--font-titoli); margin-bottom: 8px; }
 .membro h3 { margin: 0; }
